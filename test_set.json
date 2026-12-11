@@ -1,0 +1,14 @@
+[
+  {"question": "When did Chandrayaan-3 land on the Moon?", "expected": "23 August 2023", "source": "Chandrayaan-3.txt", "keywords": ["2023"]},
+  {"question": "When was the Mars Orbiter Mission launched?", "expected": "5 November 2013", "source": "Mars_Orbiter_Mission.txt", "keywords": ["2013"]},
+  {"question": "When was Aditya-L1 launched?", "expected": "2 September 2023", "source": "Aditya-L1.txt", "keywords": ["2023"]},
+  {"question": "When did the Mars Orbiter Mission enter Mars orbit?", "expected": "24 September 2014", "source": "Mars_Orbiter_Mission.txt", "keywords": ["2014"]},
+  {"question": "In which year was Vikram Sarabhai born?", "expected": "1919", "source": "Vikram_Sarabhai.txt", "keywords": ["1919"]},
+  {"question": "What is the name of the Chandrayaan-3 rover?", "expected": "Pragyan", "source": "Chandrayaan-3.txt", "keywords": ["Pragyan"]},
+  {"question": "What is the name of the Chandrayaan-3 lander?", "expected": "Vikram", "source": "Chandrayaan-3.txt", "keywords": ["Vikram"]},
+  {"question": "Which rocket launched Chandrayaan-3?", "expected": "LVM3", "source": "Chandrayaan-3.txt", "keywords": ["LVM3"]},
+  {"question": "In which year was ISRO formed?", "expected": "1969", "source": "Indian_Space_Research_Organisation.txt", "keywords": ["1969"]},
+  {"question": "When did Aditya-L1 reach its halo orbit around the L1 point?", "expected": "6 January 2024", "source": "Aditya-L1.txt", "keywords": ["2024"]},
+  {"question": "In which year was the first PSLV launch attempted?", "expected": "1993", "source": "Polar_Satellite_Launch_Vehicle.txt", "keywords": ["1993"]},
+  {"question": "Which launch vehicle was used for the Mars Orbiter Mission?", "expected": "PSLV", "source": "Mars_Orbiter_Mission.txt", "keywords": ["PSLV"]}
+]
